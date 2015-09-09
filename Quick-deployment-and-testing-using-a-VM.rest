@@ -21,7 +21,7 @@ First login to the VM
    | Password:vagrant
 
 
-1. Download the ``cssscl`` package code from and install the program 
+1. Download the ``cssscl`` package and install the program 
 
   .. code-block:: bash 
     
