@@ -93,7 +93,7 @@ For more information about the ``cssscl`` ``build_dbs`` please consult its help 
 
 Note that for the test set data the parameters of the model have already been optimized and are included as part of the test set data, thus optimization is not required to be performed prior to running the classifier.
 
-This will run the classifier with all the similarity measures (including the compression and the blast measure) described in Borozan I et al. "Integrating alignment-based and alignment-free sequence similarity measures for biological sequence classification."  Bioinformatics. 2015 Jan 7. pii: btv006. 
+This will run the classifier with all the similarity measures (including the compression and the blast measure) described in Borozan et al. "Integrating alignment-based and alignment-free sequence similarity measures for biological sequence classification."  Bioinformatics. 2015 Jan 7. pii: btv006. 
 
 For more information about the cssscl ``classify`` please consult its help page by typing: 
  
