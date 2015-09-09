@@ -1,4 +1,4 @@
-We have setup an OVF-formatted virtual machine (VM) running Ubuntu provisioned with Python 2.7.3 (including all the python modules), MongoDB, BLAST, plzip and jellyfish for the quick testing of the CSSSCL program. The VM also includes taxon and test data.
+We have setup an OVF-formatted virtual machine (VM) running Ubuntu provisioned with Python 2.7.3 (including all the python modules), MongoDB, BLAST, plzip and jellyfish for the quick testing of the ``cssscl`` program. The VM also includes taxon and test data.
 
 **Procedure for setting up the VM**
 
