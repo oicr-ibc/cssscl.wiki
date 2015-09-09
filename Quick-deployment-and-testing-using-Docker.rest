@@ -16,7 +16,6 @@ We have setup a Dockerfile to create an image and a container that runs ubuntu 1
 
     .. code-block:: bash 
 
-      # cd to the ubuntucsss dir
       $ cd ./ubuntucsss   
 
 2. Build the docker image using the Dockerfile located in the ubuntucss directory as shown below
@@ -77,8 +76,6 @@ For more information about the ``cssscl`` ``build_dbs`` please consult its help 
 
 7. Perform the classification using ``cssscl`` :
 
-Note that for the test set data the parameters of the model have already been optimized and are included as part of the test set data, thus optimization is not required to be performed prior to running the classifier.
-
     .. code-block:: bash 
 
       $ cssscl classify -c -blast blastn -tax genus -nt 2 /home/test_data/test/TEST.fa /home/test_data/
@@ -87,7 +84,9 @@ Note that for the test set data the parameters of the model have already been op
 
 **Note**: in the above example the output file ``cssscl_results_genus.txt`` with classification results will be located in the directory where the TEST.fa resides. 
 
-This will run the classifier with all the similarity measures (including the compression and the blast measure) described in:  Borozan I, Watt S, Ferretti V. "Integrating alignment-based and alignment-free sequence similarity measures for biological sequence classification."  Bioinformatics. 2015 Jan 7. pii: btv006. 
+Note that for the test set data the parameters of the model have already been optimized and are included as part of the test set data, thus optimization is not required to be performed prior to running the classifier.
+
+This will run the classifier with all the similarity measures (including the compression and the blast measure) described in Borozan I et al. "Integrating alignment-based and alignment-free sequence similarity measures for biological sequence classification."  Bioinformatics. 2015 Jan 7. pii: btv006. 
 
 For more information about the cssscl ``classify`` please consult its help page by typing: 
  
