@@ -1,3 +1,4 @@
+
 -tax {phylum,class,order,family,genus,species}, --taxonRank {phylum,class,order,family,genus,species}
 
                         Specify the taxon rank for classification (default = phylum)
