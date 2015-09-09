@@ -56,7 +56,7 @@ This will run the container with 8 cpus
 Accept all the values prompted by default by pressing [ENTER]  
  
 
-Run the ``cssscl`` classifier
+**Run the** ``cssscl`` **classifier**
 
 
 6. Build the necessary databases from the training set:
