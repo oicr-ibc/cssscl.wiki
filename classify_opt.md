@@ -13,5 +13,7 @@
  
                    Specify the number of threads to be used (default = 1)
 
- -opt, --optimize     Find the optimum k-mer value and estimate the accuracy
-                      of predictions (default = False)
+ -opt, --optimize     
+
+                   Find the optimum k-mer value and estimate the accuracy
+                   of predictions (default = False)
