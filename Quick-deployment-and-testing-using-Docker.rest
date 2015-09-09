@@ -71,16 +71,11 @@ By default all databases will be outputted to the ``directory`` where the train.
 
 For more information about the ``cssscl`` ``build_dbs`` please consult its help page by typing:
 
-
 .. code-block:: bash 
 
     $ cssscl build_dbs --help
 
-
-For more information about cssscl please read the INSTALL.rst provided with this package.
-
-
-7. Perform the classification using the CSSSCL model:
+7. Perform the classification using ``cssscl`` :
 
 Note that for the test set data the parameters of the model have already been optimized and are included as part of the test set data, thus optimization is not required to be performed prior to running the classifier.
 
@@ -99,5 +94,3 @@ For more information about the cssscl ``classify`` please consult its help page 
 .. code-block:: bash 
 
     $ cssscl classify --help 
-
-For more information about cssscl please read the README.rst or the INSTALL.rst provided with this package.
