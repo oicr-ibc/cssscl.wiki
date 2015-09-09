@@ -1,4 +1,4 @@
-The ``cssscl_check_pre_installation.sh`` script will automatically install necessary dependencies and third party software on Ubuntu and Debian distributions.
+The ``cssscl_check_pre_installation.sh`` script will automatically install necessary dependencies and third party software for Ubuntu and Debian distributions.
 
 For all the other Linux distributions see the **Additional instructions for non-automated installation of third party software necessary for running the cssscl** in the README.rst file. 
 
