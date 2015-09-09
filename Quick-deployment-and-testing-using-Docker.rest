@@ -77,13 +77,13 @@ By default all databases will be outputted to the ``directory`` where the train.
 
 For more information about the ``cssscl`` ``build_dbs`` please consult its help page by typing:
 
-    .. code-block:: bash 
+    .. code-block:: bash
 
       $ cssscl build_dbs --help
 
 8. Perform the classification using ``cssscl`` :
 
-    .. code-block:: bash 
+    .. code-block:: bash
 
       $ cssscl classify -c -blast blastn -tax genus -nt 2 /home/test_data/test/TEST.fa /home/test_data/
 
