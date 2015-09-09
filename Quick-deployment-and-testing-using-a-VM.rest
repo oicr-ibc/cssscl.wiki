@@ -31,7 +31,7 @@ First login to the VM
     $ cd cssscl/
     # check the installation 
     $ ./cssscl_check_pre_installation.sh
-    # for system wide installation:
+    # install
     $ sudo pip install .
 
 2. Configure ``cssscl`` :
