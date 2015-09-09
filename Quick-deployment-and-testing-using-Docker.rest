@@ -14,10 +14,10 @@ We have setup a Dockerfile to create an image and a container that runs ubuntu 1
 
 1.  ``cd`` to the ubuntucsss ``dir``
 
-.. code-block:: bash 
+     .. code-block:: bash 
 
-   # cd to the ubuntucsss dir
-   $ cd ./ubuntucsss   
+        # cd to the ubuntucsss dir
+        $ cd ./ubuntucsss   
 
 2. Build the docker image using the Dockerfile located in the ubuntucss directory as shown below
 
