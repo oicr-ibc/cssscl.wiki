@@ -62,8 +62,6 @@ For more information about cssscl please read the REAME.rst or the INSTALL.rst p
 
 4. Perform the classification using ``cssscl``:
 
-Note that for the test set data the parameters of the model have already been optimized and are included as part of the test set data, thus optimization is not required to be performed prior to running the classifier.
-
   .. code-block:: bash 
 
     $ cssscl classify -c -blast blastn -tax genus -nt 2 /home/vagrant/test_data/test/TEST.fa /home/vagrant/test_data/
@@ -72,6 +70,8 @@ Note that for the test set data the parameters of the model have already been op
 (the whole process should take ~ 29 min using 2 CPUs)
 
 Note that in the above example the output file ``cssscl_results_genus.txt`` with classification results will be located in the directory where the TEST.fa resides. 
+
+Note that for the test set data the parameters of the model have already been optimized and are included as part of the test set data, thus optimization is not required to be performed prior to running the classifier.
 
 This will run the classifier with all the similarity measures (including the compression and the blast measure) described in:  Borozan I, Watt S, Ferretti V. "Integrating alignment-based and alignment-free sequence similarity measures for biological sequence classification."  Bioinformatics. 2015 Jan 7. pii: btv006. 
 
