@@ -19,7 +19,7 @@ First login to the VM
    | Password:vagrant
 
 
-1. Download the cssscl package code from and install the program 
+1. Download the ``cssscl`` package code from and install the program 
 
   .. code-block:: bash 
     
@@ -32,7 +32,7 @@ First login to the VM
     # for system wide installation:
     $ sudo pip install .
 
-2. Configure cssscl :
+2. Configure ``cssscl`` :
 
   .. code-block:: bash 
 
@@ -58,7 +58,7 @@ By default all databases will be outputted to the ``directory`` where the train.
 For more information about cssscl please read the REAME.rst or the INSTALL.rst provided with this package.
 
 
-4. Perform the classification using the CSSSCL model:
+4. Perform the classification using ``cssscl``:
 
 Note that for the test set data the parameters of the model have already been optimized and are included as part of the test set data, thus optimization is not required to be performed prior to running the classifier.
 
@@ -79,6 +79,6 @@ For more information about the cssscl ``classify`` please consult its help page 
 
     $ cssscl classify --help 
 
-For more information about cssscl please read the INSTALL.rst provided with this package.
+For more information about ''cssscl'' please read the README.rst and INSTALL.rst provided with this package.
 
 
