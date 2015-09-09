@@ -1,6 +1,6 @@
 We have setup an OVF-formatted virtual machine (VM) running Ubuntu provisioned with Python 2.7.3 (including all the python modules), MongoDB, BLAST, plzip and jellyfish for the quick testing of the CSSSCL program. The VM also includes taxon and test data.
 
-**Procedure**
+**Procedure for setting up the VM**
 
    | 1. Download the .ova file from `here <https://collaborators.oicr.on.ca/vferretti/borozan_cssscl/cssscl_opt.ova>`_
    | 2. In Workstation, select File > Import appliance.
@@ -32,9 +32,6 @@ First login to the VM
     # for system wide installation:
     $ sudo pip install .
 
-
-For more information about ``cssscl`` please read the REAME.rst or the INSTALL.rst provided with this package.
-
 2. Configure cssscl :
 
   .. code-block:: bash 
@@ -54,12 +51,9 @@ Accept all the values prompted by default by pressing [ENTER]
 
 By default all databases will be outputted to the ``directory`` where the train.fa resides.
 
-For more information about the cssscl ``build_dbs`` please consult its help page by typing:
-
   .. code-block:: bash 
 
     $ cssscl build_dbs --help
-
 
 For more information about cssscl please read the REAME.rst or the INSTALL.rst provided with this package.
 
