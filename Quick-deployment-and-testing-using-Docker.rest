@@ -56,7 +56,7 @@ This will run the container with 8 cpus
 Accept all the values prompted by default by pressing [ENTER]  
  
 
-Run the cssscl classifier
+Run the ``cssscl`` classifier
 
 
 6. Build the necessary databases from the training set:
@@ -69,7 +69,7 @@ Run the cssscl classifier
 
 By default all databases will be outputted to the ``directory`` where the train.fa resides (note that all paths provided need to be absolute/full paths to the files/directories).
 
-For more information about the cssscl ``build_dbs`` please consult its help page by typing:
+For more information about the ``cssscl`` ``build_dbs`` please consult its help page by typing:
 
 
 .. code-block:: bash 
