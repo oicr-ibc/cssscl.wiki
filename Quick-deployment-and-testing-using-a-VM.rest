@@ -15,8 +15,8 @@ We have setup an OVF-formatted virtual machine (VM) running Ubuntu provisioned w
 
 First login to the VM
 
-| precise64 login:vagrant
-| Password:vagrant
+   | precise64 login:vagrant
+   | Password:vagrant
 
 
 1. Download the cssscl package code from and install the program 
