@@ -95,7 +95,7 @@ Note that for the test set data the parameters of the model have already been op
 
 This will run the classifier with all the similarity measures (including the compression and the blast measure) described in Borozan et al. "Integrating alignment-based and alignment-free sequence similarity measures for biological sequence classification."  Bioinformatics. 2015 Jan 7. pii: btv006. 
 
-For more information about the cssscl ``classify`` please consult its help page by typing: 
+For more information about the ``cssscl`` ``classify`` please consult its help page by typing: 
  
     .. code-block:: bash 
 
