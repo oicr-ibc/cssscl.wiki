@@ -50,7 +50,7 @@ We have setup a Dockerfile to create an image and a container that runs ubuntu 1
 
       $ sudo docker run -ti cssscl/ubuntucsss /bin/bash 
 
-Note: you could setup any number of cpus for the container to use as shown below:
+   Note: you could setup any number of cpus for the container to use as shown below:
 
     .. code-block:: bash 
     
